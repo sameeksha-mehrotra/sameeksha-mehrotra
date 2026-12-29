@@ -69,4 +69,4 @@ I'm a Computer Science junior at UT Austin (minors in Statistics & Data Science 
 
 - Building the AI Studio contract-review pipeline with my team
 - Adding evaluation and monitoring to my RAG chatbot
-- Looking for **Summer 2027 Applied AI / ML Engineering internships**
+- Open to part-time applied AI work in Austin, spring 2027.
